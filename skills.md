@@ -1,14 +1,14 @@
-[Home](index.md) | [Portfolio](portfolio.md) | [Resume](resume.md) | [Skills](skills.md) | [Contact](contact.md)
+---
+layout: default
+title: Skills
+---
 
 ## Skills
 
 | Area | Skills |
 |---|---|
-| Programming | [languages] |
-| Design and simulation | [CAD and analysis tools] |
-| Hardware and fabrication | [soldering, 3D printing, machining] |
-| Tools | [Git, Excel, lab equipment] |
-
-## Currently learning
-
-- [Skill or course]
+| CAD | SolidWorks, Onshape, AutoCAD |
+| Manufacturing | 3D printing (FDM), laser engraving, CNC, table saw, miter saw, drill press, router table |
+| Electronics and AV | Soldering, cable termination and pulling, Raspberry Pi, Arduino, AV/IT installation, UPS repair |
+| Software and IT | Debian Linux, Windows, Excel, Word, Access, Proxmox VE, TrueNAS Scale, Docker, Bash, TCP/IP, WordPress |
+| Safety and equipment | Scissor lift and boom lift operation |

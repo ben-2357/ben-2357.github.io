@@ -1,31 +1,43 @@
-[Home](index.md) | [Portfolio](portfolio.md) | [Resume](resume.md) | [Skills](skills.md) | [Contact](contact.md)
+---
+layout: default
+title: Portfolio
+---
 
 ## Portfolio
 
-### [Project 1 name]
-*[Class, club or personal project], [dates]*
+### Electrathon America Team
+*Pensacola Christian College, steering and braking subgroup*
 
-- **Problem:** [What needed solving?]
-- **My role:** [What you personally did]
-- **Tools:** [CAD, languages, hardware]
-- **Result:** [What happened, with numbers if you have them]
+- Did the wheel steering knuckle and spindle assemblies for the team's electric race vehicle
+- Helped with the Ackermann steering geometry
 
-<!-- Add a photo: upload it to an "images" folder, then move the next line outside this comment.
-![Project 1](images/project1.jpg)
--->
+### 3D Printed Remote Control Car
+*Built with an electrical engineering student*
 
-### [Project 2 name]
-*[Class, club or personal project], [dates]*
+- Designed the mechanical components in SolidWorks
+- Parametric, modular design with adjustable gear ratios, steering and suspension
+- Controlled by a custom mobile app over Bluetooth
 
-- **Problem:**
-- **My role:**
-- **Tools:**
-- **Result:**
+### Classroom AV Standardization
+*PCC Engineering Department, summer 2026*
 
-### [Project 3 name]
-*[Class, club or personal project], [dates]*
+- Part of a three-person team that converted 70 classrooms to a standard touchscreen-controlled system in one summer
+- Pulled CAT6 runs and terminated custom cables
+- Installed Raspberry Pi 5 touchscreen controllers for input switching and projector control
 
-- **Problem:**
-- **My role:**
-- **Tools:**
-- **Result:**
+### Ferris Wheel
+*Engineering Graphics final project*
+
+Led a student team to design and 3D print a functional Ferris wheel.
+
+### Prop Clock Tower Controller Enclosure
+
+Modeled and 3D printed a SolidWorks case for an Arduino Uno R3 and DMX shield that drives the hour and minute hands of a prop clock tower.
+
+### Classroom Credenza Mockups
+
+Created Onshape renderings and drawings showing where to place Raspberry Pi controllers and cable garages, so leadership could approve the layout before any drilling.
+
+### Homelab Server
+
+Built a Proxmox VE and TrueNAS Scale server running Docker applications, with Proxmox Backup Server and a Frigate camera system.
